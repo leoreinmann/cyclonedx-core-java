@@ -159,7 +159,8 @@ parsing first.</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="../model/LicenseChoice.html" title="class in org.cyclonedx.model">LicenseChoice</a></span>&nbsp;<span class="element-name">resolve</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/javase/8/docs/api/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;licenseString)</span></div>
 <div class="block">Attempts to resolve the specified license string via SPDX license identifier and expression
-parsing first. If SPDX resolution is not successful, the method will attempt fuzzy matching.</div>
+parsing first. If SPDX resolution is not successful, the method will attempt resolution
+using LicenseLynx, followed by fuzzy matching if unresolved.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>licenseString</code> - the license string to resolve</dd>
@@ -176,7 +177,8 @@ parsing first. If SPDX resolution is not successful, the method will attempt fuz
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="../model/LicenseChoice.html" title="class in org.cyclonedx.model">LicenseChoice</a></span>&nbsp;<span class="element-name">resolve</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/javase/8/docs/api/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;licenseString,
  boolean&nbsp;includeLicenseText)</span></div>
 <div class="block">Attempts to resolve the specified license string via SPDX license identifier and expression
-parsing first. If SPDX resolution is not successful, the method will attempt fuzzy matching.</div>
+parsing first. If SPDX resolution is not successful, the method will attempt resolution
+using LicenseLynx, followed by fuzzy matching if unresolved.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>licenseString</code> - the license string to resolve</dd>
@@ -194,7 +196,8 @@ parsing first. If SPDX resolution is not successful, the method will attempt fuz
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="../model/LicenseChoice.html" title="class in org.cyclonedx.model">LicenseChoice</a></span>&nbsp;<span class="element-name">resolve</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/javase/8/docs/api/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;licenseString,
  <a href="LicenseResolver.LicenseTextSettings.html" title="class in org.cyclonedx.util">LicenseResolver.LicenseTextSettings</a>&nbsp;licenseTextSettings)</span></div>
 <div class="block">Attempts to resolve the specified license string via SPDX license identifier and expression
-parsing first. If SPDX resolution is not successful, the method will attempt fuzzy matching.</div>
+parsing first. If SPDX resolution is not successful, the method will attempt resolution
+using LicenseLynx, followed by fuzzy matching if unresolved.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>licenseString</code> - the license string to resolve</dd>
